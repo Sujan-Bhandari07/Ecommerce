@@ -129,3 +129,40 @@ font-weight: 550;
     text-align: justify;
 }
 
+@media (max-width: 768px) {
+    .about .top {
+        width: 92%;
+    }
+
+    .top .aboutus {
+        flex-direction: column;
+    }
+
+    .top .aboutus figure {
+        width: 100%;
+        max-height: 420px;
+    }
+
+    .top .aboutus p {
+        width: 100%;
+    }
+
+    .bottom .boxes {
+        flex-direction: column;
+    }
+
+    .boxes .choose {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .top .aboutus figure {
+        height: 280px;
+    }
+
+    .boxes .choose {
+        padding: 28px 20px;
+    }
+}
+

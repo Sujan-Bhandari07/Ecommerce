@@ -82,3 +82,18 @@ padding: 4px;
     /* height: 100%; */
 
 }
+
+@media (max-width: 768px) {
+    .searchcom .bor {
+        width: 92%;
+    }
+
+    .searchcom .searchform {
+        width: 100%;
+    }
+
+    .searchcom .searchform .search {
+        width: 100%;
+        height: 38px;
+    }
+}

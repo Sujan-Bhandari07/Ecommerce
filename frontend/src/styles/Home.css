@@ -224,6 +224,122 @@ padding-bottom: 1.2vh;
   color: white;
 }
 
+@media (max-width: 1024px) {
+  .hero {
+    width: 92vw;
+  }
+
+  .leftttt h2 {
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+  }
+
+  .latest,
+  .bestseller {
+    width: 92vw;
+  }
+
+  .cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 420px;
+  }
+
+  .leftttt {
+    width: 52%;
+    padding: 24px;
+  }
+
+  .home .right {
+    width: 48%;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .policies {
+    gap: 24px;
+  }
+
+  .home form {
+    width: min(92%, 430px);
+  }
+
+  .home input {
+    width: calc(100% - 120px);
+  }
+
+  .home button {
+    padding: 12px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    width: 94vw;
+    min-height: 0;
+    flex-direction: column-reverse;
+  }
+
+  .leftttt,
+  .home .right {
+    width: 100%;
+  }
+
+  .leftttt {
+    min-height: 220px;
+  }
+
+  .leftttt h2 {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .home .right {
+    height: 220px;
+  }
+
+  .latest,
+  .bestseller {
+    width: 94vw;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 12px;
+  }
+
+  .policies {
+    flex-wrap: wrap;
+  }
+
+  .policies figure {
+    width: 40%;
+  }
+
+  .subscription {
+    padding-inline: 16px;
+    text-align: center;
+  }
+
+  .subscription h5 {
+    font-size: 1.35rem;
+  }
+
+  .home form {
+    display: flex;
+  }
+
+  .home input {
+    min-width: 0;
+  }
+}
+
 
 
 

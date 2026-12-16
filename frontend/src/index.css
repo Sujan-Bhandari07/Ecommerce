@@ -18,6 +18,28 @@ body {
   min-height: 100vh;
 }
 
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+figure,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
 /* Basic styling for all components */
 main {
   width: 100%;
@@ -26,5 +48,55 @@ main {
 a{
   text-decoration: none;
   color: black;
+}
+
+/* Admin pages use inline layout styles, so they are handled with
+   the existing global stylesheet until dedicated admin CSS is added. */
+@media (max-width: 768px) {
+  .adminlayout {
+    flex-direction: column !important;
+  }
+
+  .adminlayout aside {
+    width: 100% !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid #eef0f3;
+  }
+
+  .adminlayout aside > div:last-child {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+
+  .adminlayout section {
+    width: 100% !important;
+  }
+
+  .add > div {
+    padding: 16px !important;
+  }
+
+  .list,
+  .ol {
+    padding: 12px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .ol > div:last-child > div {
+    grid-template-columns: 40px minmax(0, 1fr) !important;
+  }
+
+  .ol > div:last-child > div > div:last-child {
+    grid-column: 1 / -1;
+    text-align: left !important;
+  }
+
+  .ol select,
+  .add select,
+  .add input,
+  .add textarea {
+    width: 100% !important;
+  }
 }
 

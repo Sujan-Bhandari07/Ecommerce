@@ -230,3 +230,21 @@ gap: 10vw;
     position: relative;
     bottom: 2vh;
 }  
+
+@media (max-width: 480px) {
+  .order {
+    padding-inline: 12px;
+  }
+
+  .ord .l {
+    align-items: flex-start;
+  }
+
+  .ord .l .bis {
+    width: auto;
+  }
+
+  .ord .m {
+    width: auto;
+  }
+}

@@ -197,3 +197,74 @@ width: 100%;
     padding: 1vh 1vw;
     font-size: .9rem;
 }
+
+@media (max-width: 1024px) {
+    .cartcon .payments {
+        width: 32vw;
+        left: auto;
+        align-self: flex-end;
+    }
+
+    .cartcon .payment {
+        left: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .cartcon .bogs .bogs {
+        padding-inline: 12px;
+    }
+
+    .cartcon .bogs .left figure {
+        width: 80px;
+    }
+
+    .cartcon .bogs .mid {
+        height: auto;
+    }
+
+    .cartcon .bogs .right figure {
+        width: 24px;
+    }
+
+    .cartcon .payments {
+        width: min(100%, 420px);
+    }
+}
+
+@media (max-width: 480px) {
+    .cartcon {
+        max-width: 94vw;
+    }
+
+    .cartcon .bogs .bogs {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .cartcon .bogs .left {
+        width: 100%;
+    }
+
+    .cartcon .bogs .left figure {
+        width: 72px;
+    }
+
+    .cartcon .bogs .mid,
+    .cartcon .bogs .right {
+        bottom: 0;
+    }
+
+    .cartcon .bogs .mid {
+        margin-left: 82px;
+    }
+
+    .cartcon .bogs .right {
+        margin-left: auto;
+    }
+
+    .cartcon .payment {
+        min-height: 44px;
+    }
+}

@@ -41,6 +41,7 @@ const getcart = async (req, res) => {
 
 const getall = async (req, res) => {
   try {
+
     const cart = await Cart.find({});
     if (!cart) {
       return error(res, "Cant find cart");

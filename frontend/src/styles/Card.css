@@ -24,3 +24,27 @@
       font-weight: 300;
       text-transform: capitalize;
       font-size: .9rem;}
+
+@media (max-width: 1024px) {
+    .card img {
+        width: 100%;
+        height: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .card img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card img {
+        height: 150px;
+    }
+
+    .caption .name,
+    .caption .price {
+        font-size: 0.82rem;
+    }
+}

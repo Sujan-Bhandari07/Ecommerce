@@ -188,3 +188,62 @@ font-size: .9rem;
 text-transform: capitalize;
 }
 
+@media (max-width: 1024px) {
+    .placeorder {
+        gap: 6vw;
+    }
+
+    .placeorder > .dd {
+        width: 55%;
+    }
+
+    .placeorder .payments {
+        width: 32vw;
+    }
+
+    .paymentoo {
+        left: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .placeorder {
+        width: 92vw;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    .placeorder > .dd {
+        width: 100%;
+    }
+
+    .placeorder .payments {
+        width: min(100%, 420px);
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .placeorder .dd form .n {
+        flex-direction: column;
+    }
+
+    .dd form input {
+        width: 100%;
+    }
+
+    .placeorder .mt {
+        flex-wrap: wrap;
+    }
+
+    .placeorder .method button,
+    .paymentoo {
+        min-height: 44px;
+    }
+
+    .paymentoo {
+        width: 100%;
+    }
+}
+

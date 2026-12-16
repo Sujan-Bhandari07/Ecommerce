@@ -2,7 +2,9 @@ import mongoose from 'mongoose';
 
 const connectDB = async () => {
   try {
-    const conn = await mongoose.connect("mongodb+srv://sujanbhandari474_db_user:6CXBeU9yyxj0Wq2j@cluster0.fh4tasy.mongodb.net/ecommerce" ||  process.env.MONGO_URI );
+    const conn = await mongoose.connect( process.env.MONGO_URI,{
+      dbName:"ecommerce"
+    } );
     console.log(`MongoDB Connected: ${conn.connection.host}`);
   } catch (error) {
     console.error(`Error: ${error.message}`);

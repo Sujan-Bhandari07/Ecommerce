@@ -86,3 +86,20 @@ cursor: pointer;
 .none{
     display: none;
 }
+
+@media (max-width: 768px) {
+    .login .form {
+        width: min(92%, 420px);
+    }
+
+    .login form input {
+        padding: 10px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login {
+        height: auto;
+        min-height: 60vh;
+    }
+}
