@@ -50,13 +50,6 @@ Forever is an e-commerce website with two sides: a storefront where customers pl
 
 The backend is a single Express server backed by MongoDB, with product images stored on Cloudinary.
 
-## Live Links
-
-| App | URL |
-| --- | --- |
-| **Storefront** | [ecommerce-frontend-tpyf.onrender.com](https://ecommerce-frontend-tpyf.onrender.com/) |
-| **Admin panel** | <!-- VERIFY: add admin URL --> _add URL_ |
-| **API** | <!-- VERIFY: add backend URL --> _add URL_ |
 
 ## Features
 
